@@ -1,0 +1,10 @@
+{
+  "dependencyConfig": {
+    "name": "date",
+    "libPath": "external/date",
+    "linkType": "static",
+    "libs": ["date-tz"],
+    "version": "3.0.4"
+  },
+  "libraryOptions": {}
+}
